@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    image: crypto-news
+    ports:
+      - "3000:3000"
+    environment:
+      SOLANA_RPC_URL: https://api.mainnet-beta.solana.com
+      RAYDIUM_API_BASE: https://api-v3.raydium.io
+      PRICE_FALLBACK: "on"
+      COINGECKO_BASE: https://api.coingecko.com/api/v3
+      COINGECKO_API_KEY: #put-your-key-here
